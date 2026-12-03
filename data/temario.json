@@ -771,6 +771,13 @@
       "url": "https://rafabg77.github.io/Test-electoral-DEMO/",
       "fecha": "2026-11-10",
       "activo": true
+    },
+    {
+      "titulo": "Meditaci N (sin clasificar)",
+      "tipo": "otro",
+      "url": "https://rafabg77.github.io/Meditaci-n/",
+      "fecha": "2026-12-02",
+      "activo": true
     }
   ]
 }
